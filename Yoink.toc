@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Yoink
+## Notes: Loot pops out and flies into your bag, and the bag bounces when it lands. /yoink
+## Author: Frank
+## Version: 1.0.0
+## SavedVariables: YoinkDB
+## IconTexture: Interface\AddOns\Yoink\Icon
+
+Yoink.lua
